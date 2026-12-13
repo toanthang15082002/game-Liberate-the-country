@@ -1,0 +1,370 @@
+[
+  {
+    "question": "An đạp xe từ nhà đến trường mất 10 phút, biết tốc độ của An là 12m/s. Tính quãng đường từ nhà An đến trường?",
+    "answers": {
+      "A": "7200 m",
+      "B": "2,5 m",
+      "C": "3 km",
+      "D": "4 km"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Khi đồ thị quãng đường – thời gian là đường thẳng song song với trục thời gian thì",
+    "answers": {
+      "A": "vật chuyển động nhanh dần.",
+      "B": "vật chuyển động chậm dần.",
+      "C": "vật chuyển động đều.",
+      "D": "vật không chuyển động."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Hình dưới là đồ thị quãng đường - thời gian của một vật chuyển động (đường thẳng đi qua gốc tọa độ O(0; 0), tại t = 2h vật đi được 40 km, tại t = 4h vật đi được 80 km). Xác định trên đồ thị cho biết, sau 3h vật đi được quãng đường là bao nhiêu?",
+    "answers": {
+      "A": "40 km.",
+      "B": "80 km.",
+      "C": "60 km.",
+      "D": "20 km."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Khoảng cách an toàn tối thiểu giữa hai xe khi tham gia giao thông trên đường bộ trong điều kiện mặt đường khô ráo với tốc độ lưu hành trên 60 km/h đến 80 km/h là bao nhiêu?",
+    "answers": {
+      "A": "35 m.",
+      "B": "55 m.",
+      "C": "70 m.",
+      "D": "100 m."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Một xe máy đi với tốc độ 15 m/s trên đường cao tốc. Theo quy tắc “3 giây” thì xe máy đó cần có khoảng cách an toàn với xe trước là bao nhiêu?",
+    "answers": {
+      "A": "35 m.",
+      "B": "55 m.",
+      "C": "70 m.",
+      "D": "45 m."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Khi gảy đàn guitar, bộ phận nào của đàn dao động và phát ra âm thanh?",
+    "answers": {
+      "A": "Thùng đàn.",
+      "B": "Dây đàn.",
+      "C": "Cần đàn.",
+      "D": "Không khí xung quanh đàn."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Độ cao của âm phụ thuộc vào yếu tố nào sau đây của nguồn âm?",
+    "answers": {
+      "A": "Biên độ dao động.",
+      "B": "Tần số dao động.",
+      "C": "Môi trường truyền âm.",
+      "D": "Thời gian dao động."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Sóng âm truyền nhanh nhất trong môi trường nào sau đây?",
+    "answers": {
+      "A": "Chất rắn.",
+      "B": "Chất lỏng.",
+      "C": "Chất khí.",
+      "D": "Chân không."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Trong các vật liệu sau đây, vật liệu nào hấp thụ âm tốt (phản xạ âm kém) thường dùng để làm tường cách âm?",
+    "answers": {
+      "A": "Tấm kính phẳng.",
+      "B": "Mặt đá hoa cương.",
+      "C": "Tấm xốp mềm.",
+      "D": "Tấm kim loại nhẵn."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Tại sao sóng âm không thể truyền qua môi trường chân không?",
+    "answers": {
+      "A": "Vì chân không là môi trường không có khối lượng.",
+      "B": "Vì chân không là môi trường không có màu sắc.",
+      "C": "Vì chân không là môi trường không có hạt vật chất nào.",
+      "D": "Vì không thể đặt nguồn âm trong môi trường chân không."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Hiện tượng nào sau đây không thể hiện sự truyền hoặc chuyển hóa năng lượng ánh sáng?",
+    "answers": {
+      "A": "Cây xanh quang hợp nhờ ánh sáng mặt trời.",
+      "B": "Tấm thu nhiệt làm nóng nước nhờ ánh sáng mặt trời.",
+      "C": "Gió thổi làm quay cánh quạt của tuabin gió.",
+      "D": "Đèn năng lượng mặt trời chiếu sáng vào ban đêm sau khi sạc ban ngày."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trong bảng tuần hoàn, các nguyên tố hóa học được xếp trong cùng một cột có:",
+    "answers": {
+      "A": "tính chất hóa học tương tự nhau",
+      "B": "tính chất vật lí tương tự nhau",
+      "C": "tính chất hóa học không giống nhau",
+      "D": "tính chất vật lí khác nhau"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Các phát biểu sau về sóng âm và đặc trưng của âm đúng hay sai? — Độ to của âm phụ thuộc vào biên độ dao động của nguồn âm.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Các phát biểu sau về sóng âm và đặc trưng của âm đúng hay sai? — Khi tần số dao động càng lớn thì âm phát ra càng trầm (thấp).",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Các phát biểu sau về sóng âm và đặc trưng của âm đúng hay sai? — Khi ta đánh trống, mặt trống không dao động và phát ra âm thanh.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Các phát biểu sau về sóng âm và đặc trưng của âm đúng hay sai? — Một vật thực hiện được 300 dao động trong 6 giây thì tần số dao động của vật là 50 Hz.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Đánh giá phát biểu sau đúng hay sai: Đơn chất là chất mà phân tử gồm các nguyên tử có khối lượng không bằng nhau.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Đánh giá phát biểu sau đúng hay sai: Phân tử glycerol chứa 3 nguyên tử carbon, tám nguyên tử hydrogen và 3 nguyên tử oxygen. Khối lượng phân tử của glycerol là 92 amu.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Đánh giá phát biểu sau đúng hay sai: Cho khí methane vào bình kín, nung nóng ở nhiệt độ cao trong một thời gian thích hợp thì thu được carbon và khí hydrogen nên trong methane có các nguyên tố C, H và O.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Đánh giá phát biểu sau đúng hay sai: Các phân tử có khối lượng và số nguyên tử bằng nhau thì thuộc cùng một chất.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Hoa đi xe đạp từ nhà đến thư viện hết 20 phút với tốc độ 2 m/s. Quãng đường từ nhà Hoa đến thư viện dài bao nhiêu?",
+    "answers": {
+      "A": "60 m.",
+      "B": "2400 m.",
+      "C": "360 km.",
+      "D": "36 km."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Từ đồ thị quãng đường – thời gian của một vật chuyển động thẳng đều, ta có thể xác định được",
+    "answers": {
+      "A": "khối lượng của vật.",
+      "B": "tốc độ chuyển động của vật.",
+      "C": "kích thước của vật.",
+      "D": "màu sắc của vật."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Hình dưới là đồ thị quãng đường - thời gian của một ô tô chuyển động (OA là đoạn thẳng đi lên từ (0; 0) đến (2; 180), AB là đoạn thẳng nằm ngang từ (2; 180) đến (4; 180), BC là đoạn thẳng đi lên từ (4; 180) đến (6; 240)). Hãy mô tả chuyển động của ô tô trên các đoạn OA, AB và BC.",
+    "answers": {
+      "A": "OA: chuyển động nhanh dần; AB: không chuyển động; BC: chuyển động chậm dần.",
+      "B": "OA: chuyển động chậm dần; AB: không chuyển động; BC: chuyển động chậm dần.",
+      "C": "OA: chuyển động với tốc độ không đổi; AB: chuyển động nhanh dần; BC: chuyển động với tốc độ không đổi.",
+      "D": "OA: chuyển động với tốc độ không đổi; AB: không chuyển động; BC: chuyển động với tốc độ không đổi."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Khoảng cách an toàn tối thiểu giữa hai xe khi tham gia giao thông trên đường bộ trong điều kiện mặt đường khô ráo với tốc độ lưu hành trên 80 km/h đến 100 km/h là bao nhiêu?",
+    "answers": {
+      "A": "35 m.",
+      "B": "55 m.",
+      "C": "70 m.",
+      "D": "100 m."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Camera của thiết bị bắn tốc độ ghi và tính được thời gian ô tô chạy từ vạch mốc 1 sang vạch mốc 2 cách nhau 4 m là 0,25 s. Tốc độ của ô tô là",
+    "answers": {
+      "A": "20 m/s.",
+      "B": "16 m/s.",
+      "C": "20 km/h.",
+      "D": "10 km/h."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Khi gõ mạnh vào mặt trống thì tiếng trống phát ra sẽ to hơn khi gõ nhẹ vì",
+    "answers": {
+      "A": "mặt trống dao động nhanh hơn.",
+      "B": "mặt trống dao động với biên độ lớn hơn.",
+      "C": "tần số dao động của mặt trống tăng lên.",
+      "D": "kích thước mặt trống lớn hơn."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Đơn vị của tần số dao động là",
+    "answers": {
+      "A": "mét trên giây (m/s).",
+      "B": "đề-xi-ben (dB).",
+      "C": "héc (Hz).",
+      "D": "giây (s)."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Tại sao các phi hành gia trên Mặt Trăng không thể nói chuyện trực tiếp với nhau như trên Trái Đất mà phải dùng bộ đàm?",
+    "answers": {
+      "A": "Vì trên Mặt Trăng quá lạnh.",
+      "B": "Vì trên Mặt Trăng không có không khí (môi trường chân không) nên sóng âm không truyền được.",
+      "C": "Vì lực hút trên Mặt Trăng nhỏ.",
+      "D": "Vì khoảng cách giữa các phi hành gia quá xa."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Tiếng vang được hình thành khi nào?",
+    "answers": {
+      "A": "Khi âm phản xạ đến tai ta cùng lúc với âm trực tiếp.",
+      "B": "Khi âm phản xạ đến tai ta chậm hơn âm trực tiếp ít nhất 1/15 giây.",
+      "C": "Khi âm gặp vật cản mềm và bị hấp thụ hoàn toàn.",
+      "D": "Khi nguồn âm đặt trong môi trường chân không."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Khi ta gõ nhẹ vào mặt trống, mặt trống phát ra âm thanh. Nguyên nhân trực tiếp tạo ra âm thanh đó là gì?",
+    "answers": {
+      "A": "Không khí xung quanh trống bị nén lại đột ngột.",
+      "B": "Mặt trống dao động làm không khí xung quanh dao động và truyền âm tới tai.",
+      "C": "Dùi trống va chạm mạnh vào thành trống.",
+      "D": "Trống nằm trên mặt phẳng cứng."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Thiết bị nào sau đây sử dụng trực tiếp năng lượng ánh sáng mặt trời để tạo ra điện năng?",
+    "answers": {
+      "A": "Bếp gas.",
+      "B": "Bình nước nóng.",
+      "C": "Pin quang điện (pin mặt trời).",
+      "D": "Kính lúp."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trong bảng tuần hoàn, các nguyên tố hóa học được xếp trong cùng một hàng có:",
+    "answers": {
+      "A": "số electron lớp ngoài cùng bằng nhau",
+      "B": "số lớp electron bằng nhau",
+      "C": "số diện tích hạt nhân nguyên tử bằng nhau",
+      "D": "số hạt trong nguyên tử bằng nhau"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Các phát biểu sau về dao động và tiếng ồn đúng hay sai? — Biên độ dao động càng nhỏ thì âm nghe được càng to.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Các phát biểu sau về dao động và tiếng ồn đúng hay sai? — Tai người bình thường có thể nghe được mọi âm thanh có tần số bất kỳ.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Các phát biểu sau về dao động và tiếng ồn đúng hay sai? — Khi gảy dây đàn, dây đàn dao động và truyền sóng âm qua không khí tới tai người nghe.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Các phát biểu sau về dao động và tiếng ồn đúng hay sai? — Một vật dao động với tần số 40 Hz, trong 20 giây vật thực hiện được 400 dao động.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Đánh giá phát biểu sau đúng hay sai: Đơn chất là chất mà phân tử gồm các nguyên tử có khối lượng bằng nhau.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Đánh giá phát biểu sau đúng hay sai: Cho khí methane vào bình kín, nung nóng ở nhiệt độ cao trong một thời gian thích hợp thì thu được carbon và khí hydrogen nên trong methane có các nguyên tố C và H.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Đánh giá phát biểu sau đúng hay sai: Phân tử glycerol chứa 3 nguyên tử carbon, tám nguyên tử hydrogen và 3 nguyên tử oxygen. Khối lượng phân tử của glycerol là 92 amu.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Đánh giá phát biểu sau đúng hay sai: Các phân tử có khối lượng và số nguyên tử bằng nhau thì thuộc cùng một chất.",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  }
+]

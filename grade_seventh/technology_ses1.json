@@ -1,0 +1,630 @@
+[
+  {
+    "question": "Nhóm cây trồng nào sau đây thuộc nhóm cây lương thực phổ biến ở Việt Nam?",
+    "answers": {
+      "A": "Lúa, ngô, khoai, sắn.",
+      "B": "Cà phê, cao su, hồ tiêu, điều.",
+      "C": "Cam, xoài, nhãn, vải.",
+      "D": "Hoa hồng, hoa cúc, hoa lan, cây cảnh."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Đặc điểm cơ bản của trồng trọt công nghệ cao là:",
+    "answers": {
+      "A": "hoàn toàn phụ thuộc vào điều kiện thời tiết tự nhiên.",
+      "B": "sử dụng hoàn toàn sức kéo của trâu, bò và lao động thủ công.",
+      "C": "ứng dụng công nghệ tiên tiến, tự động hóa trong sản xuất để nâng cao năng suất và chất lượng.",
+      "D": "chỉ trồng duy nhất một loại cây quanh năm trên diện tích đất nhỏ."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Vai trò quan trọng nhất của ngành trồng trọt đối với đời sống con người và nền kinh tế nước ta là:",
+    "answers": {
+      "A": "chỉ dùng để làm đẹp cảnh quan đô thị.",
+      "B": "cung cấp lương thực, thực phẩm cho con người, thức ăn cho chăn nuôi và nguyên liệu cho công nghiệp, xuất khẩu.",
+      "C": "thay thế hoàn toàn ngành công nghiệp chế biến và dịch vụ.",
+      "D": "chỉ tạo việc làm cho người dân ở các khu công nghiệp lớn."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Đất trồng gồm những thành phần chính là:",
+    "answers": {
+      "A": "Phần khí, phần lỏng, phần rắn.",
+      "B": "Phần rắn, phân bón hóa học và ánh sáng mặt trời.",
+      "C": "Cát, sỏi, đá vôi và thuốc bảo vệ thực vật.",
+      "D": "Nước, không khí và rễ cây đã khô héo."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Mục đích chính của công việc cày đất và bừa đất trước khi gieo trồng là:",
+    "answers": {
+      "A": "Làm cho đất nén chặt lại để giữ cây không bị đổ khi có gió lớn.",
+      "B": "Làm đất tơi xốp, thoáng khí, tăng khả năng giữ nước, chất dinh dưỡng và diệt cỏ dại, mầm bệnh.",
+      "C": "Làm trôi hết lớp đất màu bề mặt để lộ ra lớp đá bên dưới.",
+      "D": "Tăng độ chua và độ mặn của đất để kích thích hạt giống nảy mầm."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Công việc nào sau đây thuộc quy trình kĩ thuật gieo trồng cây?",
+    "answers": {
+      "A": "Thu hái quả chín và bảo quản hạt giống.",
+      "B": "Xử lí hạt giống, gieo hạt hoặc trồng cây con đúng thời vụ và khoảng cách.",
+      "C": "Tỉa cành, tạo tán khi cây đã trưởng thành và ra quả.",
+      "D": "Phơi khô, đóng gói nông sản sau thu hoạch."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Biện pháp chăm sóc nào giúp cung cấp nước đầy đủ và kịp thời cho cây trồng phát triển?",
+    "answers": {
+      "A": "Làm cỏ, vun xới.",
+      "B": "Bón phân thúc.",
+      "C": "Tưới nước hợp lí.",
+      "D": "Tỉa, dặm cây."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trong các biện pháp phòng trừ sâu, bệnh hại cây trồng, biện pháp nào sử dụng thiên địch hoặc chế phẩm sinh học để tiêu diệt sâu hại?",
+    "answers": {
+      "A": "Biện pháp hóa học.",
+      "B": "Biện pháp sinh học.",
+      "C": "Biện pháp thủ công.",
+      "D": "Biện pháp canh tác."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Vì sao cần phải tỉa, dặm cây kịp thời sau khi gieo hạt?",
+    "answers": {
+      "A": "Để tăng lượng thuốc bảo vệ thực vật cần phun cho ruộng cây.",
+      "B": "Để đảm bảo mật độ cây trồng hợp lí, giúp cây nhận đủ ánh sáng và chất dinh dưỡng.",
+      "C": "Để làm giảm số lượng cây trên ruộng xuống mức thấp nhất có thể.",
+      "D": "Để đất trồng nhanh bị khô hạn và cỏ dại dễ mọc hơn."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Phương pháp thu hoạch sản phẩm trồng trọt phổ biến bằng cách dùng tay bẻ, ngắt hoặc dùng dao, kéo cắt lấy bộ phận sử dụng của cây gọi là:",
+    "answers": {
+      "A": "đào, nhổ.",
+      "B": "hái, cắt.",
+      "C": "tuốt, đập.",
+      "D": "gặt máy liên hợp."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Đối với các loại cây lấy củ như khoai lang, khoai tây, cà rốt, phương pháp thu hoạch phổ biến là:",
+    "answers": {
+      "A": "hái quả trên cành.",
+      "B": "đào hoặc nhổ.",
+      "C": "cắt ngọn non.",
+      "D": "rung cành cho rụng."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhân giống vô tính cây trồng là phương pháp tạo ra cây mới từ:",
+    "answers": {
+      "A": "hạt giống được thụ phấn tự nhiên.",
+      "B": "một bộ phận sinh dưỡng (thân, cành, lá, rễ) của cây mẹ.",
+      "C": "sự kết hợp giữa phấn hoa và noãn của hai cây khác loài.",
+      "D": "quá trình lai tạo hạt giống trong phòng thí nghiệm."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Phương pháp nào sau đây không phải là phương pháp nhân giống vô tính cây trồng phổ biến?",
+    "answers": {
+      "A": "Giâm cành.",
+      "B": "Chiết cành.",
+      "C": "Ghép cây.",
+      "D": "Gieo hạt."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Khi thực hiện kĩ thuật giâm cành, vì sao cần cắt bớt lá trên cành giâm và giữ ẩm cho giá thể?",
+    "answers": {
+      "A": "Để hạn chế sự thoát hơi nước qua lá và tạo điều kiện thuận lợi cho cành giâm ra rễ.",
+      "B": "Để cành giâm không thể quang hợp và nhanh chóng rụng hết lá.",
+      "C": "Để cành giâm phát triển thành cây to ngay lập tức mà không cần ra rễ.",
+      "D": "Để ngăn cản không cho chồi non mọc lên từ các mắt trên cành giâm."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Bước đầu tiên khi lập kế hoạch cho một dự án trồng rau an toàn là gì?",
+    "answers": {
+      "A": "Thu hoạch và bán sản phẩm ra thị trường.",
+      "B": "Xác định loại rau cần trồng, quy mô diện tích và thời gian thực hiện dự án.",
+      "C": "Phun thuốc bảo vệ thực vật phòng trừ sâu bệnh.",
+      "D": "Tổng kết, đánh giá hiệu quả kinh tế của dự án."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Khoản mục nào sau đây cần được tính vào chi phí vật tư khi lập dự toán cho dự án trồng rau an toàn?",
+    "answers": {
+      "A": "Tiền mua hạt giống, phân bón hữu cơ, giá thể hoặc đất trồng và dụng cụ làm vườn.",
+      "B": "Tiền thưởng sau khi bán hết số rau thu hoạch được.",
+      "C": "Tiền lãi thu được từ việc bán rau cho người tiêu dùng.",
+      "D": "Số lượng rau gia đình tự sử dụng trong bữa ăn hằng ngày."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Trong quy trình trồng rau an toàn, việc đảm bảo thời gian cách li sau khi bón phân hoặc sử dụng thuốc bảo vệ thực vật sinh học nhằm mục đích gì?",
+    "answers": {
+      "A": "Giúp cây rau tăng trọng lượng thật nhanh trước khi bán.",
+      "B": "Đảm bảo sản phẩm rau thu hoạch không còn tồn dư chất độc hại, an toàn cho sức khỏe người tiêu dùng.",
+      "C": "Làm cho lá rau có màu vàng úa để dễ phân biệt với rau thường.",
+      "D": "Tiết kiệm nước tưới trong suốt quá trình chăm sóc rau."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Căn cứ vào mục đích sử dụng chủ yếu, rừng ở Việt Nam được chia thành ba loại phổ biến nào?",
+    "answers": {
+      "A": "Rừng thông, rừng tre nứa, rừng tràm.",
+      "B": "Rừng phòng hộ, rừng đặc dụng, rừng sản xuất.",
+      "C": "Rừng tự nhiên, rừng ngập mặn, rừng núi đá vôi.",
+      "D": "Rừng nhiệt đới, rừng ôn đới, rừng lá kim."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Điểm khác biệt cơ bản giữa rừng đặc dụng và rừng sản xuất là gì?",
+    "answers": {
+      "A": "Rừng đặc dụng chủ yếu để bảo tồn thiên nhiên, nguồn gen sinh vật rừng, di tích lịch sử; còn rừng sản xuất chủ yếu để cung cấp gỗ, lâm sản ngoài gỗ và kinh doanh.",
+      "B": "Rừng đặc dụng chỉ trồng cây ăn quả; còn rừng sản xuất chỉ trồng cây lấy bóng mát.",
+      "C": "Rừng đặc dụng không có động vật sinh sống; còn rừng sản xuất có nhiều động vật quý hiếm.",
+      "D": "Rừng đặc dụng được phép khai thác gỗ tự do; còn rừng sản xuất bị cấm hoàn toàn việc khai thác."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Công việc nào sau đây thuộc hoạt động chăm sóc cây rừng sau khi trồng?",
+    "answers": {
+      "A": "Khai thác trắng toàn bộ cây gỗ lớn trong rừng.",
+      "B": "Phát quang cây dại, làm cỏ, xới đất và bón phân cho cây rừng mới trồng.",
+      "C": "Đốt thực bì bừa bãi vào mùa khô hanh.",
+      "D": "Chăn thả gia súc tự do vào khu vực rừng mới trồng cây non."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhóm cây trồng nào sau đây thuộc nhóm cây công nghiệp phổ biến ở Việt Nam?",
+    "answers": {
+      "A": "Lúa, ngô, khoai lang, sắn.",
+      "B": "Cà phê, cao su, hồ tiêu, chè.",
+      "C": "Cam, bưởi, xoài, nhãn.",
+      "D": "Rau muống, cải xanh, xà lách, mồng tơi."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Lợi ích nổi bật của việc áp dụng trồng trọt công nghệ cao là:",
+    "answers": {
+      "A": "tăng sự phụ thuộc của cây trồng vào thời tiết tự nhiên.",
+      "B": "sử dụng nhiều sức lao động thủ công hơn so với truyền thống.",
+      "C": "nâng cao năng suất, chất lượng nông sản, tiết kiệm tài nguyên và bảo vệ môi trường.",
+      "D": "giảm diện tích đất canh tác xuống mức bằng không."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Ngành trồng trọt có vai trò nào sau đây đối với lĩnh vực chăn nuôi?",
+    "answers": {
+      "A": "Cung cấp phân bón hóa học cho vật nuôi.",
+      "B": "Cung cấp thức ăn thô xanh và thức ăn tinh cho vật nuôi.",
+      "C": "Thay thế hoàn toàn vai trò của ngành thủy sản.",
+      "D": "Cung cấp máy móc hiện đại cho trang trại chăn nuôi."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Trong các thành phần chính của đất trồng, thành phần nào cung cấp nước và các chất dinh dưỡng hòa tan cho rễ cây hấp thụ?",
+    "answers": {
+      "A": "Phần rắn.",
+      "B": "Phần khí.",
+      "C": "Phần lỏng.",
+      "D": "Đá mẹ."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Công việc lên luống khi làm đất trồng trọt có tác dụng chính là gì?",
+    "answers": {
+      "A": "Làm cho đất bị nén chặt để cỏ dại không mọc được.",
+      "B": "Giúp dễ chăm sóc, chống ngập úng và tạo tầng đất dày cho cây phát triển.",
+      "C": "Làm tăng độ mặn và độ phèn của đất trồng.",
+      "D": "Ngăn cản không cho rễ cây tiếp xúc với không khí."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Yêu cầu quan trọng khi thực hiện gieo hạt hoặc trồng cây con là:",
+    "answers": {
+      "A": "gieo trồng càng dày càng tốt để thu hoạch được nhiều sản phẩm.",
+      "B": "thực hiện đúng thời vụ, đảm bảo khoảng cách và độ sâu phù hợp.",
+      "C": "gieo hạt trên bề mặt đất khô cứng chưa được làm đất.",
+      "D": "chỉ trồng cây vào mùa mưa bão lớn."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Biện pháp chăm sóc nào giúp bổ sung kịp thời chất dinh dưỡng cho cây trồng trong quá trình sinh trưởng, phát triển?",
+    "answers": {
+      "A": "Bón phân thúc.",
+      "B": "Tỉa, dặm cây.",
+      "C": "Làm cỏ, vun xới.",
+      "D": "Che nắng cho cây."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Trong các biện pháp phòng trừ sâu, bệnh hại cây trồng, việc dùng tay bắt sâu, dùng bẫy đèn hoặc vợt bắt côn trùng thuộc biện pháp nào?",
+    "answers": {
+      "A": "Biện pháp hóa học.",
+      "B": "Biện pháp sinh học.",
+      "C": "Biện pháp thủ công.",
+      "D": "Biện pháp kiểm dịch thực vật."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Công việc làm cỏ, vun xới định kì cho cây trồng mang lại lợi ích nào sau đây?",
+    "answers": {
+      "A": "Giúp cỏ dại phát triển mạnh hơn để giữ ẩm cho đất.",
+      "B": "Diệt trừ cỏ dại cạnh tranh dinh dưỡng, làm đất thoáng khí và giúp cây đứng vững.",
+      "C": "Làm đứt toàn bộ rễ chính của cây trồng để cây ra nhiều hoa.",
+      "D": "Tăng lượng nước bốc hơi từ bề mặt đất vào mùa khô."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Phương pháp thu hoạch phổ biến đối với các loại cây lấy hạt như lúa, ngô bằng cách tách hạt ra khỏi bông hoặc bắp gọi là:",
+    "answers": {
+      "A": "đào, nhổ.",
+      "B": "hái, ngắt.",
+      "C": "tuốt, đập.",
+      "D": "tỉa thưa."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Đối với các loại cây ăn quả như cam, bưởi, xoài, phương pháp thu hoạch phù hợp nhất là:",
+    "answers": {
+      "A": "đào gốc.",
+      "B": "nhổ cả cây.",
+      "C": "hái hoặc cắt quả.",
+      "D": "tuốt lá và đập cành."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Đặc điểm của cây con được tạo ra bằng phương pháp nhân giống vô tính là:",
+    "answers": {
+      "A": "mang các đặc điểm giống với cây mẹ.",
+      "B": "có bộ rễ cọc phát triển mạnh hơn cây trồng từ hạt.",
+      "C": "luôn tạo ra các giống cây mới hoàn toàn khác với cây mẹ.",
+      "D": "thời gian từ khi trồng đến khi ra hoa, kết quả rất dài."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhân giống vô tính cây trồng thường được áp dụng cho nhóm cây nào?",
+    "answers": {
+      "A": "Cây lương thực",
+      "B": "Cây lấy hạt",
+      "C": "Cây lấy củ",
+      "D": "Cây ăn quả, cây hoa, cây cảnh"
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Khi thực hiện kĩ thuật giâm cành, vì sao cần chọn cành bánh tẻ khỏe mạnh, không sâu bệnh?",
+    "answers": {
+      "A": "Vì cành bánh tẻ có khả năng tích lũy chất dinh dưỡng tốt, dễ ra rễ và nảy chồi.",
+      "B": "Vì cành bánh tẻ rất giòn và dễ gãy khi cắm xuống đất.",
+      "C": "Vì cành bánh tẻ không còn khả năng quang hợp.",
+      "D": "Vì cành bánh tẻ không cần tưới nước vẫn sống được."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nội dung nào sau đây cần có trong bản kế hoạch thực hiện dự án trồng rau an toàn?",
+    "answers": {
+      "A": "Mục tiêu, quy mô diện tích, thời gian, phân công công việc và dự toán chi phí.",
+      "B": "Chỉ cần ghi tên các thành viên trong nhóm mà không cần dự toán chi phí.",
+      "C": "Danh sách các loại thuốc bảo vệ thực vật hóa học độc hại nhất.",
+      "D": "Giá bán rau dự kiến của các năm trước ở nước ngoài."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Khi lập dự toán chi phí cho dự án trồng rau an toàn, khoản tiền nào sau đây không thuộc chi phí vật tư?",
+    "answers": {
+      "A": "Tiền mua hạt giống và phân bón hữu cơ.",
+      "B": "Tiền mua giá thể hoặc đất sạch trồng rau.",
+      "C": "Tiền mua dụng cụ làm vườn như bình tưới, xẻng nhỏ.",
+      "D": "Tiền bán rau thu được sau khi kết thúc dự án."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Trong sản xuất rau an toàn, việc sử dụng phân bón hữu cơ đã ủ hoai mục thay cho phân tươi nhằm mục đích gì?",
+    "answers": {
+      "A": "Giúp vi sinh vật gây bệnh phát triển nhanh trên lá rau.",
+      "B": "Hạn chế mầm bệnh, mùi hôi và đảm bảo an toàn vệ sinh cho sản phẩm rau.",
+      "C": "Làm cho đất trồng bị chua và thoái hóa nhanh hơn.",
+      "D": "Tăng lượng tồn dư hóa chất độc hại trong đất."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Loại rừng nào ở Việt Nam được sử dụng chủ yếu để phòng chống thiên tai, bảo vệ nguồn nước, chống xói mòn đất và điều hòa khí hậu?",
+    "answers": {
+      "A": "Rừng sản xuất.",
+      "B": "Rừng phòng hộ.",
+      "C": "Rừng đặc dụng.",
+      "D": "Rừng trồng lấy gỗ."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Điểm khác biệt cơ bản giữa rừng phòng hộ và rừng sản xuất là gì?",
+    "answers": {
+      "A": "Rừng phòng hộ chủ yếu để bảo vệ môi trường sinh thái, chắn gió, chắn cát, giữ nước; còn rừng sản xuất chủ yếu để cung cấp gỗ, lâm sản ngoài gỗ và kinh doanh.",
+      "B": "Rừng phòng hộ chỉ trồng cây công nghiệp lâu năm; còn rừng sản xuất chỉ trồng cây lương thực.",
+      "C": "Rừng phòng hộ được phép khai thác trắng tự do; còn rừng sản xuất nghiêm cấm mọi hoạt động khai thác.",
+      "D": "Rừng phòng hộ không có tác dụng điều hòa khí hậu; còn rừng sản xuất có tác dụng chính là bảo tồn di tích lịch sử."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Hoạt động nào sau đây góp phần chăm sóc và bảo vệ rừng cây mới trồng?",
+    "answers": {
+      "A": "Chặt phá cây non để lấy đất làm nương rẫy.",
+      "B": "Làm cỏ, xới đất xung quanh gốc, tỉa cành và phòng trừ sâu bệnh cho cây rừng.",
+      "C": "Thả trâu, bò tự do vào khu vực mới trồng cây rừng.",
+      "D": "Đốt cỏ khô ngay sát gốc cây rừng vào mùa hanh khô."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Vườn quốc gia thuộc loại rừng nào?",
+    "answers": {
+      "A": "Rừng sản xuất.",
+      "B": "Rừng phòng hộ.",
+      "C": "Rừng trồng nguyên liệu.",
+      "D": "Rừng đặc dụng."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Một khu rừng được sử dụng để bảo vệ di tích lịch sử, danh lam thắng cảnh và phục vụ nghiên cứu khoa học. Khu rừng đó thuộc loại nào?",
+    "answers": {
+      "A": "Rừng sản xuất.",
+      "B": "Rừng phòng hộ.",
+      "C": "Rừng trồng nguyên liệu.",
+      "D": "Rừng đặc dụng."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Rừng là gì?",
+    "answers": {
+      "A": "Là nơi chỉ có nhiều cây gỗ sinh sống.",
+      "B": "Là một hệ sinh thái bao gồm hệ thực vật rừng, động vật rừng, vi sinh vật rừng, đất rừng và các yếu tố môi trường khác.",
+      "C": "Là khu vực chỉ có động vật hoang dã.",
+      "D": "Là khu vực đất được sử dụng để trồng cây nông nghiệp."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Thành phần nào sau đây là thành phần chính của rừng?",
+    "answers": {
+      "A": "Đất rừng.",
+      "B": "Động vật rừng.",
+      "C": "Hệ thực vật rừng.",
+      "D": "Vi sinh vật rừng."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Thời vụ trồng rừng thích hợp nhất là khi nào?",
+    "answers": {
+      "A": "Thời tiết quá nóng và khô.",
+      "B": "Thời tiết ấm, độ ẩm vừa phải và có nước tưới đầy đủ.",
+      "C": "Thời tiết quá lạnh và khô.",
+      "D": "Thời tiết nắng nóng kéo dài."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Vì sao nên trồng rừng vào thời tiết ấm, độ ẩm vừa phải và có nước tưới đầy đủ?",
+    "answers": {
+      "A": "Giúp cây con có điều kiện thuận lợi để bén rễ, sinh trưởng và phát triển tốt.",
+      "B": "Giúp cây không cần chăm sóc.",
+      "C": "Giúp cây không cần ánh sáng.",
+      "D": "Giúp cây không cần chất dinh dưỡng."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Loại dụng cụ nào sau đây được sử dụng để trồng và chăm sóc rau?",
+    "answers": {
+      "A": "Búa, cưa, đục.",
+      "B": "Bay, bình tưới nước.",
+      "C": "Kìm, tua vít.",
+      "D": "Máy khoan, máy cắt."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Vì sao chậu hoặc thùng xốp trồng rau cần có lỗ thoát nước?",
+    "answers": {
+      "A": "Để giữ nước ngập trong chậu.",
+      "B": "Để tránh tình trạng đọng nước, tạo điều kiện thuận lợi cho rễ cây phát triển.",
+      "C": "Để đất nhanh bị khô.",
+      "D": "Để hạn chế sự phát triển của rễ."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Thời điểm thích hợp để tưới nước cho rau hằng ngày là khi nào?",
+    "answers": {
+      "A": "Giữa trưa nắng nóng.",
+      "B": "Sáng sớm hoặc chiều mát.",
+      "C": "Ban đêm muộn.",
+      "D": "Bất cứ thời điểm nào, không cần quan tâm thời tiết."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Vì sao cần tưới nước thường xuyên cho rau, đặc biệt vào những ngày nắng nóng?",
+    "answers": {
+      "A": "Vì nước giúp cây duy trì các hoạt động sống và sinh trưởng, phát triển.",
+      "B": "Vì nước giúp cây không cần ánh sáng.",
+      "C": "Vì nước làm cho cây không cần chất dinh dưỡng.",
+      "D": "Vì nước có thể thay thế hoàn toàn phân bón."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Gia đình bạn An có một mảnh vườn trồng rau cải xanh. Sau khi làm đất, bạn An tiến hành gieo hạt, chăm sóc và phòng trừ sâu bệnh cho vườn rau. Nhận định: \"Tưới nước, làm cỏ, vun xới và bón phân thúc là các công việc chăm sóc cây trồng phổ biến.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Gia đình bạn An có một mảnh vườn trồng rau cải xanh. Sau khi làm đất, bạn An tiến hành gieo hạt, chăm sóc và phòng trừ sâu bệnh cho vườn rau. Nhận định: \"Việc làm cỏ và vun xới giúp hạn chế sự cạnh tranh dinh dưỡng của cỏ dại, làm đất tơi xốp và giữ ẩm cho rễ cây phát triển.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Gia đình bạn An có một mảnh vườn trồng rau cải xanh. Sau khi làm đất, bạn An tiến hành gieo hạt, chăm sóc và phòng trừ sâu bệnh cho vườn rau. Nhận định: \"Khi phát hiện một vài con sâu ăn lá xuất hiện rải rác trên luống rau cải, bạn An nên phun ngay thuốc bảo vệ thực vật hóa học liều cao để tiêu diệt triệt để và thu hoạch rau vào ngày hôm sau.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Gia đình bạn An có một mảnh vườn trồng rau cải xanh. Sau khi làm đất, bạn An tiến hành gieo hạt, chăm sóc và phòng trừ sâu bệnh cho vườn rau. Nhận định: \"Sau khi sử dụng các dụng cụ làm vườn và bón phân hữu cơ hoai mục, bạn An cần rửa sạch dụng cụ, thu gom bao bì đúng nơi quy định và rửa tay sạch sẽ để đảm bảo an toàn lao động, vệ sinh môi trường.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhóm học sinh lớp 7A thực hiện dự án trồng rau muống an toàn trên diện tích 10 m² tại vườn rễ cây trong thời gian 35 ngày. Nhận định: \"Trong bản kế hoạch dự án trồng rau an toàn, cần xác định rõ mục tiêu, quy mô diện tích, thời gian thực hiện, phân công công việc và dự toán chi phí.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhóm học sinh lớp 7A thực hiện dự án trồng rau muống an toàn trên diện tích 10 m² tại vườn rễ cây trong thời gian 35 ngày. Nhận định: \"Rau an toàn là loại rau được sản xuất theo quy trình kĩ thuật bảo đảm hạn chế tới mức thấp nhất dư lượng hóa chất độc hại, vi sinh vật gây bệnh và kim loại nặng.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhóm học sinh lớp 7A thực hiện dự án trồng rau muống an toàn trên diện tích 10 m² tại vườn rễ cây trong thời gian 35 ngày. Nhận định: \"Nếu dự toán chi phí của nhóm gồm: hạt giống 40 000 đồng, phân bón hữu cơ 60 000 đồng, vật tư khác 50 000 đồng; sau 35 ngày thu hoạch được 25kg rau sạch và bán với giá 12 000 đồng/kg thì nhóm học sinh bị lỗ 150 000 đồng.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhóm học sinh lớp 7A thực hiện dự án trồng rau muống an toàn trên diện tích 10 m² tại vườn rễ cây trong thời gian 35 ngày. Nhận định: \"Để đảm bảo an toàn lao động và vệ sinh môi trường trong quá trình thực hiện dự án, nhóm học sinh nên sử dụng nước sạch để tưới rau, mang găng tay khi làm đất, bón phân và thu gom rác thải nông nghiệp đúng nơi quy định.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Gia đình bạn Minh có một mảnh vườn nhỏ trồng rau xà lách. Sau khi làm đất và lên luống, bạn Minh tiến hành gieo hạt, chăm sóc và bảo vệ vườn rau. Nhận định: \"Việc lên luống trước khi gieo hạt giúp thoát nước tốt khi trời mưa, tránh ngập úng cho rễ cây xà lách.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Gia đình bạn Minh có một mảnh vườn nhỏ trồng rau xà lách. Sau khi làm đất và lên luống, bạn Minh tiến hành gieo hạt, chăm sóc và bảo vệ vườn rau. Nhận định: \"Tưới nước đều đặn với lượng vừa đủ và làm cỏ, vun xới định kì giúp cây rau phát triển khỏe mạnh.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Gia đình bạn Minh có một mảnh vườn nhỏ trồng rau xà lách. Sau khi làm đất và lên luống, bạn Minh tiến hành gieo hạt, chăm sóc và bảo vệ vườn rau. Nhận định: \"Khi thấy trên lá rau có vài con ốc sên và sâu non, bạn Minh nên phun ngay thuốc trừ sâu hóa học nồng độ cao rồi cắt rau bán vào sáng hôm sau.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Gia đình bạn Minh có một mảnh vườn nhỏ trồng rau xà lách. Sau khi làm đất và lên luống, bạn Minh tiến hành gieo hạt, chăm sóc và bảo vệ vườn rau. Nhận định: \"Sau khi hoàn thành công việc chăm sóc rau, bạn Minh cần vệ sinh sạch sẽ dụng cụ làm vườn, thu gom rác thải đúng nơi quy định và rửa tay bằng xà phòng.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhóm học sinh lớp 7B thực hiện dự án trồng rau cải ngọt an toàn trên diện tích 12 m² tại vườn trường trong thời gian 30 ngày. Nhận định: \"Trong bản kế hoạch dự án, nhóm cần xác định rõ loại rau trồng, diện tích, thời gian thực hiện, phân công nhiệm vụ và dự toán kinh phí.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhóm học sinh lớp 7B thực hiện dự án trồng rau cải ngọt an toàn trên diện tích 12 m² tại vườn trường trong thời gian 30 ngày. Nhận định: \"Rau an toàn là loại rau có thể sử dụng phân bón hóa học và thuốc bảo vệ thực vật sát ngày thu hoạch miễn là rửa thật sạch bằng nước trước khi ăn.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhóm học sinh lớp 7B thực hiện dự án trồng rau cải ngọt an toàn trên diện tích 12 m² tại vườn trường trong thời gian 30 ngày. Nhận định: \"Nếu dự toán chi phí của nhóm gồm: hạt giống 35 000 đồng, phân bón hữu cơ 75 000 đồng, vật tư khác 40 000 đồng; sau 30 ngày thu hoạch được 30kg rau sạch và bán với giá 15 000 đồng/kg thì nhóm học sinh thu được số tiền lãi là 300 000 đồng.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhóm học sinh lớp 7B thực hiện dự án trồng rau cải ngọt an toàn trên diện tích 12 m² tại vườn trường trong thời gian 30 ngày. Nhận định: \"Trong quá trình trồng rau, việc sử dụng nước tưới sạch, đeo găng tay khi làm đất và tuân thủ thời gian cách li giúp đảm bảo an toàn lao động và chất lượng nông sản.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  }
+]

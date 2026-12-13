@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Những ý kiến nào dưới đây là đúng?",
+    "answers": {
+      "A": "Có thể hùa theo ý kiến của số đông để phê bình công kích, không cần chú ý đến ngôn từ hay hậu quả vì đây là thế giới ảo, không sợ ai biết tên thật của mình.",
+      "B": "Việc sỉ nhục, bôi nhọ người khác trên mạng, đưa tin bài sai sự thật, công bố ảnh hoặc thông tin cá nhân của người khác mà không được sự đồng ý của họ đều là những hành vi phạm pháp.",
+      "C": "Nên công kích một người vì người đó không giống với số đông còn lại",
+      "D": "Chia sẻ những bài có liên quan đến thông tin cá nhân của người khác để thu hút nhiều lượt người xem trên mạng."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Điểm tích cực khi tham gia mạng xã hội là gì?",
+    "answers": {
+      "A": "Xao lãng mục tiêu cá nhân.",
+      "B": "Giảm tương tác giữa người với người.",
+      "C": "Tiếp nhận thông tin, học hỏi kiến thức và kỹ năng.",
+      "D": "Thiếu riêng tư."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trong các ứng dụng sau đâu là mạng xã hội:",
+    "answers": {
+      "A": "Facebook",
+      "B": "Instagram",
+      "C": "YouTube",
+      "D": "Tất cả đáp án trên"
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Đâu không phải là điểm tích cực khi tham gia mạng xã hội?",
+    "answers": {
+      "A": "Bày tỏ quan niệm cá nhân.",
+      "B": "Kết nối bạn bè.",
+      "C": "Giới thiệu bản thân với mọi người.",
+      "D": "Chia sẻ mọi thông tin cá nhân."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Trong các câu sau, câu nào đúng?",
+    "answers": {
+      "A": "Người dùng không thể đưa thông tin lên mạng xã hội.",
+      "B": "Số lượng người tham gia kết bạn trên mạng xã hội được giới hạn dưới 10 người.",
+      "C": "Mạng xã hội là một ứng dụng web.",
+      "D": "Người dùng chỉ có thể chia sẻ bài viết dạng văn bản cho bạn bè trên mạng xã hội."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Giao của một hàng và một cột được gọi là gì?",
+    "answers": {
+      "A": "Ô.",
+      "B": "Công thức.",
+      "C": "Hàng.",
+      "D": "Cột."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Khi gõ công thức vào một ô, kí hiệu đầu tiên cần phải gõ là gì?",
+    "answers": {
+      "A": "Dấu nhỏ hơn.",
+      "B": "Dấu ngoặc đơn.",
+      "C": "Dấu ngoặc nhọn.",
+      "D": "Dấu bằng."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Giả sử cần tính dữ liệu trong ô A1 nhân với tổng dữ liệu có trong hai ô B1 và C1. Công thức nào sau đây là đúng?",
+    "answers": {
+      "A": "=(A1*(B1+C1)",
+      "B": "=A1(B1+C1)",
+      "C": "=A1*(B1+C1)",
+      "D": "=A1*B1+C1"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trong chương trình bảng tính, mỗi bảng tính có thể chứa bao nhiêu trang tính? Chọn đáp án đúng nhất.",
+    "answers": {
+      "A": "1.",
+      "B": "2.",
+      "C": "3.",
+      "D": "Nhiều trang tính."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Để xóa một cột trong chương trình bảng tính Excel ta làm như sau?",
+    "answers": {
+      "A": "Chọn cột cần xóa và nhấn phím Delete.",
+      "B": "Chọn cột cần xóa rồi chọn lệnh Delete trên dải lệnh Home.",
+      "C": "Chọn cột cần xóa rồi chọn lệnh Font trên dải lệnh Home",
+      "D": "Chọn cột cần xóa rồi chọn lệnh Insert trên dải lệnh Home"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Để khởi động chương trình bảng tính excel, ta thực hiện:",
+    "answers": {
+      "A": "Nháy chuột lên biểu tượng Excel.",
+      "B": "Nháy chuột phải lên biểu tượng Excel.",
+      "C": "Nháy đúp chuột lên biểu tượng Excel.",
+      "D": "Nháy đúp chuột phải lên biểu tượng Excel"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trên trang tính, các ký tự chữ cái A,B,C,....được gọi là:",
+    "answers": {
+      "A": "Tên hàng.",
+      "B": "Tên ô.",
+      "C": "Tên cột.",
+      "D": "Tên khối."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trên trang tính, dãy số thứ tự 1,2,3,......được gọi là:",
+    "answers": {
+      "A": "Tên khối.",
+      "B": "Tên ô.",
+      "C": "Tên cột.",
+      "D": "Tên hàng."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Trong chương trình bảng tính, các kiểu dữ liệu cơ bản gồm:",
+    "answers": {
+      "A": "Kiểu số.",
+      "B": "Kiểu ngày.",
+      "C": "Kiểu thời trang.",
+      "D": "Kiểu số và kiểu kí tự."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Sắp xếp theo đúng thứ tự các bước nhập công thức vào ô tính: 1. Nhấn Enter  2. Nhập công thức  3. Gõ dấu =  4. Chọn ô tính",
+    "answers": {
+      "A": "4; 3; 2; 1",
+      "B": "1; 3; 2; 4",
+      "C": "2; 4; 1; 3",
+      "D": "3; 4; 2; 1"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Trong các công thức sau, công thức nào thực hiện được khi nhập vào bảng tính?",
+    "answers": {
+      "A": "= (12+8)/2^2 + 5 * 6",
+      "B": "= (12+8)/2^2 + 5 x 6",
+      "C": "= (12+8):2^2 + 5 * 6",
+      "D": "(12+8)/22 + 5 * 6"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Cho phép tính sau: (25+7) : (56–25)× ( 8 : 3) : 2+64 ×3%. Phép tính nào thực hiện được trong chương trình bảng tính?",
+    "answers": {
+      "A": "=(25+7)/(56-25)x(8/3)/2+64x3%",
+      "B": "=(25+7)/(56-25)x(8/3):2+64x3%",
+      "C": "=(25+7)/(56-25)*(8/3)/2+64* 3%",
+      "D": "=(25+7)/(56-25)*(8/3)/2+64*3%"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trong các công thức nhập vào ô tính để tính biểu thức (9+7):2 thì công thức nào toán học sau đây là đúng?",
+    "answers": {
+      "A": "(9 + 7)/2",
+      "B": "= (7 + 9):2",
+      "C": "= (9 + 7 )/2",
+      "D": "= 9+7/2"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Giả sử cần tính tổng giá trị của các ô B2 và E4, sau đó nhân với giá trị trong ô C2. Công thức nào trong số các công thức sau đây là đúng?",
+    "answers": {
+      "A": "=(E4+B2)*C2",
+      "B": "(E4+B2)*C2",
+      "C": "=C2(E4+B2)",
+      "D": "(E4+B2)C2"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Khi nhập số vào ô tính thì dữ liệu được tự động",
+    "answers": {
+      "A": "Căn trái.",
+      "B": "Căn phải.",
+      "C": "Căn giữa.",
+      "D": "Căn đều hai bên."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Phần mềm bảng tính có chức năng chính là gì?",
+    "answers": {
+      "A": "Quản trị dữ liệu.",
+      "B": "Soạn thảo văn bản và quản trị dữ liệu.",
+      "C": "Nhập và xử lí dữ liệu dưới dạng bảng.",
+      "D": "Nhập và tính toán giống như máy tính cầm tay Casio."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Thông tin được lưu dưới dạng bảng có ưu điểm gì:",
+    "answers": {
+      "A": "Tính toán nhanh chóng",
+      "B": "Dễ theo dõi, tính toán nhanh chóng",
+      "C": "Dễ sắp xếp",
+      "D": "Dễ sắp xếp, dễ theo dõi, tính toán nhanh chóng."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Chọn từ thích hợp: Thanh công thức cho biết ……….. của ô tính đang được chọn.",
+    "answers": {
+      "A": "Địa chỉ.",
+      "B": "Nội dung hoặc công thức",
+      "C": "Kiểu chữ",
+      "D": "Kiểu số"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Hộp tên cho biết thông tin:",
+    "answers": {
+      "A": "Tên của cột",
+      "B": "Tên của hàng",
+      "C": "Địa chỉ ô tính được chọn",
+      "D": "Không có ý nào đúng"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Vùng dữ liệu trên bảng tính có hình gì?",
+    "answers": {
+      "A": "Hình tam giác.",
+      "B": "Hình chữ nhật.",
+      "C": "Hình tròn.",
+      "D": "Có thể là hình bất kì."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Trên trang tính, muốn nhập dữ liệu vào ô tính, đầu tiên ta thực hiện thao tác:",
+    "answers": {
+      "A": "Nháy chuột chọn hàng cần nhập.",
+      "B": "Nháy chuột chọn cột cần nhập.",
+      "C": "Nháy chuột chọn khối ô cần nhập.",
+      "D": "Nháy chuột chọn ô cần nhập."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Trên trang tính, sau khi gõ dữ liệu từ bàn phím xong, ta nhấn phím:",
+    "answers": {
+      "A": "Enter",
+      "B": "Shift",
+      "C": "Alt",
+      "D": "Capslock"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhu cầu xử lí thông tin dạng bảng là:",
+    "answers": {
+      "A": "Dễ so sánh",
+      "B": "Dễ in ra giấy",
+      "C": "Dễ học hỏi",
+      "D": "Dễ di chuyển"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Chương trình bảng tính, ngoài chức năng tính toán còn có chức năng:",
+    "answers": {
+      "A": "Tạo biểu đồ.",
+      "B": "Tạo trò chơi.",
+      "C": "Tạo video.",
+      "D": "Tạo nhạc."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Trên trang tính, hộp tên hiển thị D6 cho ta biết:",
+    "answers": {
+      "A": "Địa chỉ của ô tại cột 6 hàng D.",
+      "B": "Địa chỉ của ô tại cột D hàng 6.",
+      "C": "Địa chỉ của ô tại hàng D đến hàng 6.",
+      "D": "Địa chỉ của ô từ cột D đến cột 6."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Thành phần nào dưới đây có trên màn hình Excel nhưng lại không có trên màn hình World?",
+    "answers": {
+      "A": "Thanh công thức, ô, thanh cuốn dọc",
+      "B": "Thanh công cụ, thanh công thức",
+      "C": "Thanh công thức, bảng chọn Data (dữ liệu), trang tính",
+      "D": "Thanh công thức, ô, thanh bảng chọn"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Vùng A5:B10 có bao nhiêu ô?",
+    "answers": {
+      "A": "5 ô",
+      "B": "10 ô",
+      "C": "11 ô",
+      "D": "12 ô"
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Nhóm lệnh nào chứa các lệnh để định dạng dữ liệu?",
+    "answers": {
+      "A": "Font và Alignment",
+      "B": "Cell và Alignment",
+      "C": "Font và Cell",
+      "D": "Alignment và Editing"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Tên cột đứng ngay sau cột AA là gì?",
+    "answers": {
+      "A": "AB",
+      "B": "ACA",
+      "C": "AAZ",
+      "D": "Đáp án khác"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Sau khi nhập dữ liệu vào ô tính, chỉ thấy xuất hiện dấu #### trong ô tính. Hãy cho biết cách sửa lỗi này?",
+    "answers": {
+      "A": "Tăng độ cao hàng",
+      "B": "Xóa dữ liệu nhập lại",
+      "C": "Chọn phông chữ khác",
+      "D": "Tăng độ rộng cột"
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Sheet 1, Sheet 2, Sheet 3, ... là:",
+    "answers": {
+      "A": "Tên của tệp tin bảng tính",
+      "B": "Tên của các trang tính",
+      "C": "Tên của các cột trong bảng tính",
+      "D": "Tên của các hàng trong bảng tính"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Phát biểu nào sau đây là đúng?",
+    "answers": {
+      "A": "Bảng tính ít được dùng trong cuộc sống",
+      "B": "Có thể thực hiện tính toán tự động trên các bảng tính thực hiện bằng tay",
+      "C": "Khi dữ liệu ban đầu thay đổi thì kết quả tính toán trong bảng tính điện tử được thay đổi một cách tự động mà không cần phải tính toán lại",
+      "D": "Chương trình bảng tính điện tử chỉ có thể xử lý dữ liệu dạng số"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Giả sử tại ô G10 có công thức G10 = H10 + 2*K10. Nếu sao chép công thức này đến ô G12 thì công thức là:",
+    "answers": {
+      "A": "=C0+ D10.",
+      "B": "=C9+ D9.",
+      "C": "=H12+ 2*K12.",
+      "D": "=C6+ D6."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Trong phần mềm bảng tính, công thức tính nào dưới đây sai?",
+    "answers": {
+      "A": "= 5^2 + 6*101",
+      "B": "= 6*(3+2)",
+      "C": "= 2(3+4)",
+      "D": "= 1^2 + 2^2"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Để tính trung bình của 2 số 7 và 9 thì công thức nào dưới đây là đúng?",
+    "answers": {
+      "A": "=7+9:2",
+      "B": "=(7+9):2",
+      "C": "=7+9/2",
+      "D": "=(7+9)/2"
+    },
+    "correct": "D"
+  }
+]
