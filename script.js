@@ -30,12 +30,13 @@ const initialLiberated = new Set([
 ]);
 // --- Các file câu hỏi ---
 const questionFiles = {
-  "Tin học": "./grade_seventh/computer_science_ses1_mid.json",
-  "Sử địa": "./grade_seventh/history_geography_ses1_mid.json",
-  "Tiếng Anh": "./grade_seventh/english_ses1_mid.json",
-  "Công nghệ": "./grade_seventh/technology_ses1_mid.json",
-  "Từ vựng": "./grade_seventh/vocabulary_practice_ses1_mid.json",
-  "Khoa học": "./grade_seventh/science_ses1_mid.json"
+  "Tin học": "./grade_seventh/computer_science_ses1.json",
+  // "Sử địa": "./grade_seventh/history_geography_ses1_mid.json",
+  //"Tiếng Anh": "./grade_seventh/english_ses1_mid.json",
+  "Công nghệ": "./grade_seventh/technology_ses1.json",
+  "GDCD": "./grade_seventh/civic_education_ses1.json",
+  // "Từ vựng": "./grade_seventh/vocabulary_practice_ses1_mid.json",
+  "Khoa học": "./grade_seventh/science_ses1.json"
 };
 
 const LOG_API_URL = "https://game-history-api.toanthang15082002.workers.dev";

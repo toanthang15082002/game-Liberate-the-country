@@ -1,0 +1,558 @@
+[
+  {
+    "question": "Hành vi nào dưới đây là biểu hiện của sự quan tâm, cảm thông và chia sẻ với người khác?",
+    "answers": {
+      "A": "Thường xuyên giúp đỡ những người gặp khó khăn.",
+      "B": "Chế giễu, trêu chọc người kém may mắn.",
+      "C": "Ghen ghét, đố kị với người khác.",
+      "D": "Dũng cảm nhận lỗi khi làm sai."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Khi biết quan tâm, cảm thông và chia sẻ con người sẽ nhận được điều gì?",
+    "answers": {
+      "A": "Mọi người yêu quý và kính trọng.",
+      "B": "Mọi người e sợ, dè chừng.",
+      "C": "Mọi người coi thường.",
+      "D": "Mọi người xa lánh."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Vào lúc rảnh rỗi B thường sang nhà A dạy bạn A học vì bạn A là người khuyết tật không thể đến trường học được. Em thấy bạn B là người như thế nào?",
+    "answers": {
+      "A": "B là người có lòng tự trọng.",
+      "B": "B là người biết quan tâm, cảm thông.",
+      "C": "B là người sống giản dị.",
+      "D": "B là người trung thực."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Hành vi nào sau đây không là biểu hiện của sự quan tâm, cảm thông và chia sẻ?",
+    "answers": {
+      "A": "Lắng nghe, động viên, an ủi, nhắn tin, gọi điện hỏi thăm.",
+      "B": "Chia sẻ về vật chất và tinh thần với những người gặp khó khăn.",
+      "C": "Khích lệ, động viên bạn bè quan tâm, cảm thông và chia sẻ với người khác.",
+      "D": "Thờ ơ trước khó khăn, mất mát của người khác."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Câu ca dao: \"Nói lời phải giữ lấy lời, đừng như con bướm đậu rồi lại bay\" nói đến phẩm chất nào?",
+    "answers": {
+      "A": "Lòng chung thủy.",
+      "B": "Lòng trung thành.",
+      "C": "Giữ chữ tín.",
+      "D": "Lòng vị tha."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Câu ca dao: \"Nói chín thì nên làm mười/ Nói mười làm chín kẻ cười người chê\" khuyên con người nên rèn luyện đức tính nào?",
+    "answers": {
+      "A": "Tiết kiệm",
+      "B": "Giữ chữ tín",
+      "C": "Tự trọng",
+      "D": "Giản dị"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Đầu năm học, M hứa với mẹ sẽ cố gắng học tập chăm chỉ hơn. Đúng như lời đã hứa, cuối năm M đạt danh hiệu học sinh giỏi và được cô giáo khen là ngày càng tiến bộ. Việc làm của M thể hiện đức tính nào dưới đây?",
+    "answers": {
+      "A": "Tôn trọng sự thật",
+      "B": "Giữ chữ tín",
+      "C": "Tôn trọng lẽ phải",
+      "D": "Tôn trọng sự khác biệt"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Giữ chữ tín là:",
+    "answers": {
+      "A": "Coi thường lòng tin của mọi người đối với mình.",
+      "B": "Tôn trọng mọi người.",
+      "C": "Yêu thương, tôn trọng mọi người.",
+      "D": "Coi trọng lòng tin của mọi người đối với mình."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Biểu hiện nào dưới đây là không giữ chữ tín?",
+    "answers": {
+      "A": "Đến hẹn đúng giờ, không để người khác chờ.",
+      "B": "Quyết tâm làm xong nhiệm vụ được giao.",
+      "C": "Hứa nhưng không thực hiện lời hứa.",
+      "D": "Nói và làm luôn đi đôi với nhau"
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Điều nào dưới đây không phải là ý nghĩa của việc giữ chữ tín?",
+    "answers": {
+      "A": "Người giữ chữ tín sẽ có được niềm tin từ người khác.",
+      "B": "Khi giữ chữ tín sẽ nhận được sự hợp tác tích cực từ người khác.",
+      "C": "Việc giữ chữ tín sẽ xây dựng được tinh thần đoàn kết với mọi người.",
+      "D": "Giữ chữ tín sẽ làm cuộc sống bị bó buộc theo khuôn mẫu."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Sản phẩm vật chất có giá trị lịch sử, văn hoá, bao gồm các di tích lịch sử văn hoá, danh lam thắng cảnh, các di vật cổ vật, bảo vật quốc gia được gọi là:",
+    "answers": {
+      "A": "Di sản.",
+      "B": "Di sản văn hóa.",
+      "C": "Di sản văn hóa vật thể.",
+      "D": "Di sản văn hóa phi vật thể."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Thành cổ Quảng Trị, ngã ba Đồng Lộc, hoàng thành Thăng Long thuộc loại di sản văn hóa nào?",
+    "answers": {
+      "A": "Di sản văn hóa vật thể.",
+      "B": "Di sản văn hóa phi vật thể.",
+      "C": "Di sản lịch sử.",
+      "D": "Danh lam thắng cảnh."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Di sản văn hóa vật thể bao gồm:",
+    "answers": {
+      "A": "Di tích lịch sử - văn hóa và tài nguyên thiên nhiên.",
+      "B": "Danh lam thắng cảnh và tài nguyên thiên nhiên.",
+      "C": "Tài nguyên thiên nhiên và môi trường.",
+      "D": "Di tích lịch sử - văn hóa và danh lam thắng cảnh."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Di sản văn hóa vật thể và phi vật thể hay còn được gọi là:",
+    "answers": {
+      "A": "Di sản văn hóa vật chất và tinh thần.",
+      "B": "Di sản văn hóa vô hình và hữu hình.",
+      "C": "Di sản văn hóa trừu tượng và phi trừu tượng.",
+      "D": "Di sản văn hóa đếm được và không đếm được."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Hát xoan, hát quan họ thuộc loại di sản văn hóa nào?",
+    "answers": {
+      "A": "Di sản văn hóa phi vật thể",
+      "B": "Di sản văn hóa vật thể",
+      "C": "Di tích lịch sử",
+      "D": "Danh lam thắng cảnh"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Hành vi nào dưới đây thể hiện giữ gìn và bảo tồn di sản văn hóa?",
+    "answers": {
+      "A": "Vẽ bậy lên tường của di tích khi tham quan.",
+      "B": "Tự ý lấy hiện vật tại nơi trưng bày để mang về.",
+      "C": "Tuyên truyền, giới thiệu di sản văn hóa quê hương cho người khác.",
+      "D": "Xả rác bừa bãi trong khu vực di tích."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Vì sao cần phải bảo tồn di sản văn hóa?",
+    "answers": {
+      "A": "Vì di sản văn hóa chỉ mang giá trị giải trí cho du khách.",
+      "B": "Vì bảo tồn di sản giúp giữ gìn bản sắc dân tộc và truyền thống tốt đẹp.",
+      "C": "Vì di sản văn hóa có thể tự bảo tồn mà không cần con người giữ gìn.",
+      "D": "Vì bảo tồn di sản giúp loại bỏ những giá trị đã cũ."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Trong các hành vi sau, hành vi nào không góp phần bảo tồn di sản văn hóa?",
+    "answers": {
+      "A": "Sưu tầm, lưu giữ và giới thiệu các tư liệu lịch sử.",
+      "B": "Hứng thú tìm hiểu và tham quan các di tích văn hóa.",
+      "C": "Tổ chức các hoạt động giáo dục về di sản văn hóa trong trường học.",
+      "D": "Buôn bán cổ vật, hiện vật trái phép."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Một trong những biểu hiện của học tập tự giác, tích cực là:",
+    "answers": {
+      "A": "Có bài tập khó thì chép sách giải",
+      "B": "Chủ động học bài, làm bài trước khi đến lớp.",
+      "C": "Chơi nhiều hơn học.",
+      "D": "Không giơ tay phát biểu mà đợi thầy cô giáo gọi."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Để có thể học tập tốt, học sinh cần phải:",
+    "answers": {
+      "A": "Giúp đỡ bố mẹ công việc gia đình.",
+      "B": "Thường xuyên tập luyện thể dục thể thao.",
+      "C": "Xác định đúng đắn mục đích học tập.",
+      "D": "Tích cực tham gia hoạt động đền ơn đáp nghĩa."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Nhận định nào sau đây là đúng?",
+    "answers": {
+      "A": "Chỉ các bạn học giỏi mới cần rèn luyện tính tự giác, tích cực",
+      "B": "Khi thầy cô giao bài tập chỉ cần làm đủ, không cần làm đúng",
+      "C": "Học sinh tự giác, tích cực sẽ được mọi người tin tưởng, tôn trọng và yêu quý.",
+      "D": "Chỉ cần xác định mục tiêu rõ ràng, còn việc thực hiện như thế nào phụ thuộc vào tâm trạng."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Học tập tự giác, tích cực, giúp ta:",
+    "answers": {
+      "A": "không ngừng tiến bộ, đạt kết quả cao trong học tập.",
+      "B": "nhận được nhiều quyền lợi, tiền bạc hơn.",
+      "C": "có cơ hội đi du lịch nhiều nơi trên thế giới.",
+      "D": "có cơ hội được gặp gỡ người nổi tiếng."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Hành động nào sau đây là biểu hiện của học tập tự giác, tích cực?",
+    "answers": {
+      "A": "Luôn để bố mẹ gọi dậy đi học.",
+      "B": "Trước giờ đi học mới soạn sách, vở.",
+      "C": "Luôn cố gắng, vượt khó, kiên trì trong học tập.",
+      "D": "Trong giờ kiểm tra, nhìn bài bạn để đạt được điểm cao."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Phản ứng của cơ thể trước những áp lực cuộc sống hay một yếu tố tác động nào đó gây ảnh hưởng xấu đến thể chất lẫn tinh thần của con người - đó là nội dung của khái niệm nào dưới đây?",
+    "answers": {
+      "A": "Căng thẳng.",
+      "B": "Yêu thương con người.",
+      "C": "Dũng cảm.",
+      "D": "Đoàn kết chống ngoại xâm."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "\"Thường xuyên đau đầu, chóng mặt, dễ nổi cáu, bực bội hoặc nóng tính...\" đó là những biểu hiện của",
+    "answers": {
+      "A": "căng thẳng.",
+      "B": "kiên trì học tập.",
+      "C": "giữ chữ tín.",
+      "D": "bạo lực học đường."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nội dung nào dưới đây không phản ánh đúng tác hại của tâm lý căng thẳng?",
+    "answers": {
+      "A": "Tác động xấu đến sức khỏe.",
+      "B": "Gây nên những rối loạn về mặt tinh thần.",
+      "C": "Ảnh hưởng đến mối quan hệ với mọi người.",
+      "D": "Khiến con người luôn lạc quan, yêu đời."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Khi phải trình bày bài thuyết trình trước lớp và cảm thấy hồi hộp, lo lắng, học sinh nên làm gì?",
+    "answers": {
+      "A": "Tự nhủ những lời tích cực, hít thở sâu và tập luyện trước nội dung trình bày.",
+      "B": "Đùn đẩy nhiệm vụ cho bạn khác vào phút chót vì sợ mắc lỗi.",
+      "C": "Đọc vội vàng cho xong chuyện mà không cần chuẩn bị kĩ.",
+      "D": "Bỏ tiết học để tránh phải đứng trước đám đông."
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Khi chuyển sang môi trường học tập mới khiến bản thân cảm thấy bỡ ngỡ, căng thẳng, cách nào giúp thích nghi tốt?",
+    "answers": {
+      "A": "Ngồi im một chỗ trong giờ ra chơi và từ chối mọi lời rủ rê.",
+      "B": "Chủ động làm quen với bạn bè, tham gia hoạt động tập thể phù hợp.",
+      "C": "So sánh bản thân với người khác rồi tự ti, buồn bã.",
+      "D": "Đòi chuyển trường ngay lập tức khi chưa kịp làm quen."
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Yếu tố nào sau đây thường là nguyên nhân dẫn đến tâm lí căng thẳng ở lứa tuổi học sinh?",
+    "answers": {
+      "A": "Ngủ đủ giấc và cân bằng thời gian học tập với vui chơi.",
+      "B": "Nhận được sự động viên, lắng nghe kịp thời từ gia đình.",
+      "C": "Áp lực điểm số, kỳ vọng quá mức hoặc mâu thuẫn trong các mối quan hệ.",
+      "D": "Tham gia các câu lạc bộ sở thích lành mạnh cùng bạn bè."
+    },
+    "correct": "C"
+  },
+  {
+    "question": "Khi nhận thấy bản thân có dấu hiệu căng thẳng kéo dài, việc làm nào thể hiện kĩ năng tự chăm sóc bản thân?",
+    "answers": {
+      "A": "Uống nhiều nước tăng lực và thức khuya để làm việc.",
+      "B": "Che giấu cảm xúc và chịu đựng một mình cho đến khi kiệt sức.",
+      "C": "Nổi nóng với người thân để trút bỏ sự bực bội.",
+      "D": "Điều chỉnh nhịp sống, nghỉ ngơi hợp lí và tâm sự với người đáng tin cậy."
+    },
+    "correct": "D"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về thái độ và cách ứng xử thể hiện sự quan tâm, cảm thông trong cuộc sống: \"Biết giúp đỡ bạn khi bạn gặp khó khăn trong học tập.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về thái độ và cách ứng xử thể hiện sự quan tâm, cảm thông trong cuộc sống: \"Phớt lờ khi bạn gặp chuyện buồn vì \"không phải việc của mình\".\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về thái độ và cách ứng xử thể hiện sự quan tâm, cảm thông trong cuộc sống: \"Chia sẻ niềm vui, nỗi buồn cùng bạn bè là cách thể hiện sự cảm thông.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về thái độ và cách ứng xử thể hiện sự quan tâm, cảm thông trong cuộc sống: \"Thường xuyên chê bai, chế giễu người khác để tạo niềm vui cho bản thân.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biểu hiện thể hiện học tập tự giác, tích cực: \"Chủ động làm bài tập, không đợi thầy cô nhắc nhở.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biểu hiện thể hiện học tập tự giác, tích cực: \"Chỉ học khi đến kỳ kiểm tra để đối phó.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biểu hiện thể hiện học tập tự giác, tích cực: \"Tham gia thảo luận, phát biểu xây dựng bài.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biểu hiện thể hiện học tập tự giác, tích cực: \"Sao chép bài của bạn để hoàn thành nhiệm vụ học tập.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về hành vi thể hiện bảo tồn và phát huy di sản văn hóa: \"Giữ gìn, bảo vệ các di tích lịch sử, danh lam thắng cảnh.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về hành vi thể hiện bảo tồn và phát huy di sản văn hóa: \"Vẽ bậy, khắc tên lên các di tích khi đi tham quan.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về hành vi thể hiện bảo tồn và phát huy di sản văn hóa: \"Tìm hiểu và giới thiệu di sản văn hóa của quê hương cho người khác.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về hành vi thể hiện bảo tồn và phát huy di sản văn hóa: \"Thu mua, buôn bán cổ vật trái phép.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về ý nghĩa của việc bảo tồn di sản văn hóa: \"Góp phần giữ gìn bản sắc dân tộc và truyền thống tốt đẹp.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về ý nghĩa của việc bảo tồn di sản văn hóa: \"Làm mất đi các giá trị văn hóa truyền thống.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về ý nghĩa của việc bảo tồn di sản văn hóa: \"Tạo điều kiện để phát triển du lịch và giáo dục thế hệ trẻ.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về ý nghĩa của việc bảo tồn di sản văn hóa: \"Khiến đời sống tinh thần của người dân nghèo nàn hơn.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về việc học sinh nên làm khi cảm thấy áp lực vì khối lượng bài tập lớn trước kì thi: \"Lập thời gian biểu chia nhỏ nội dung ôn tập theo từng ngày.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về việc học sinh nên làm khi cảm thấy áp lực vì khối lượng bài tập lớn trước kì thi: \"Thức trắng đêm liên tục để học dồn cho kịp tiến độ.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về việc học sinh nên làm khi cảm thấy áp lực vì khối lượng bài tập lớn trước kì thi: \"Xen kẽ thời gian nghỉ ngơi, vận động nhẹ để giải tỏa căng thẳng.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về việc học sinh nên làm khi cảm thấy áp lực vì khối lượng bài tập lớn trước kì thi: \"Bỏ mặc bài tập và không tham gia kiểm tra.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biểu hiện thường xuất hiện khi cơ thể đang chịu tâm lí căng thẳng: \"Tim đập nhanh, hồi hộp hoặc khó ngủ.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biểu hiện thường xuất hiện khi cơ thể đang chịu tâm lí căng thẳng: \"Tâm trạng dễ cáu gắt, lo âu hoặc mất tập trung.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biểu hiện thường xuất hiện khi cơ thể đang chịu tâm lí căng thẳng: \"Luôn cảm thấy thư thái tuyệt đối và ngủ sâu suốt ngày đêm.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biểu hiện thường xuất hiện khi cơ thể đang chịu tâm lí căng thẳng: \"Khả năng ghi nhớ tăng vọt mà không cần ôn luyện.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về cách xử lí phù hợp khi gặp mâu thuẫn hoặc hiểu lầm với bạn bè gây căng thẳng: \"Hít thở sâu để giữ bình tĩnh trước khi trao đổi.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về cách xử lí phù hợp khi gặp mâu thuẫn hoặc hiểu lầm với bạn bè gây căng thẳng: \"Chủ động trò chuyện thẳng thắn hoặc nhờ thầy cô hỗ trợ giải quyết.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về cách xử lí phù hợp khi gặp mâu thuẫn hoặc hiểu lầm với bạn bè gây căng thẳng: \"Lan truyền tin đồn xấu để trả đũa bạn.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về cách xử lí phù hợp khi gặp mâu thuẫn hoặc hiểu lầm với bạn bè gây căng thẳng: \"Tự cô lập bản thân và nghỉ học kéo dài.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biện pháp giúp ứng phó hiệu quả với tâm lí căng thẳng ở lứa tuổi học sinh: \"Tập thể dục, nghe nhạc nhẹ hoặc tham gia hoạt động ngoại khóa.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biện pháp giúp ứng phó hiệu quả với tâm lí căng thẳng ở lứa tuổi học sinh: \"Chia sẻ khó khăn với cha mẹ, thầy cô hoặc bạn bè đáng tin cậy.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "A"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biện pháp giúp ứng phó hiệu quả với tâm lí căng thẳng ở lứa tuổi học sinh: \"Giữ kín mọi áp lực một mình và dồn nén cảm xúc tiêu cực.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  },
+  {
+    "question": "Nhận định sau đây là đúng hay sai về biện pháp giúp ứng phó hiệu quả với tâm lí căng thẳng ở lứa tuổi học sinh: \"Tự trách móc, hạ thấp năng lực của bản thân mỗi khi gặp khó khăn.\"",
+    "answers": {
+      "A": "Đúng",
+      "B": "Sai"
+    },
+    "correct": "B"
+  }
+]
